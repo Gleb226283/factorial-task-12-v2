@@ -297,7 +297,7 @@ gantt
     axisFormat %H:%M
     todayMarker off
 
-    section Исполнитель 1 (4)
+    section Исполнитель 1
     A :a1, 00:00, 1h
     B :a2, 01:00, 1h
     A :a3, 02:00, 1h
@@ -312,7 +312,7 @@ gantt
     E :a12, 08:00, 30m
     F :a13, 08:30, 30m
 
-    section Исполнитель 2 (3)
+    section Исполнитель 2
     B :b1, 00:00, 1h
     A :b2, 01:00, 1h
     B :b3, 02:00, 1h
@@ -327,7 +327,7 @@ gantt
     F :b12, 08:00, 30m
     A :b13, 08:30, 30m
 
-    section Исполнитель 3 (1)
+    section Исполнитель 3
     C :c1, 00:00, 2h
     C :c2, 02:00, 1h
     D :c3, 03:00, 1h
