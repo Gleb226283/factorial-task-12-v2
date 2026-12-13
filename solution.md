@@ -295,6 +295,7 @@ gantt
     title Диаграмма Ганта — вариант 2
     dateFormat HH:mm
     axisFormat %H:%M
+    todayMarker off
 
     section Исполнитель 1 (4)
     A :a1, 00:00, 1h
